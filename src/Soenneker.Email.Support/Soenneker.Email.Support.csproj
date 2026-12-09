@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Email.Dispatcher" Version="11.0.588" />
+        <PackageReference Include="Soenneker.Email.Dispatcher" Version="11.0.589" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
